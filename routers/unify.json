@@ -9,13 +9,9 @@
     "base_url": null,
     "docs": null
   },
-  "publishes": [],
-  "volume_statements": [],
-  "routerflow": {
-    "status": "listed",
-    "volume": "not published",
-    "notes": "Listed by name only. Nobody has checked what it publishes yet: a pull request filling this in is welcome."
-  },
-  "last_checked": null,
-  "recheck_days": 14
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-09-20",
+  "last_checked": null
 }

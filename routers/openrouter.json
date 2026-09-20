@@ -9,22 +9,16 @@
     "base_url": "https://openrouter.ai/api/v1",
     "docs": "https://openrouter.ai/docs"
   },
-  "publishes": [
+  "public_data": [
     {
       "what": "tokens by model, app and serving provider; quoted and effective prices, cache-hit rate, speed and uptime per endpoint",
       "url": "https://openrouter.ai/rankings",
-      "unit": "tokens",
-      "export": "json embedded in pages and keyless stats endpoints",
-      "license": "CC BY 4.0",
-      "checked": "2026-09-20"
+      "format": "json embedded in pages and keyless stats endpoints",
+      "license": "CC BY 4.0"
     }
   ],
-  "volume_statements": [],
-  "routerflow": {
-    "status": "tracked",
-    "volume": "published",
-    "notes": "The only router that publishes token counts and the serving-provider layer. Also the router our probe sends requests through."
-  },
-  "last_checked": "2026-09-20",
-  "recheck_days": 14
+  "contact": null,
+  "status": "tracked",
+  "added": "2026-09-20",
+  "last_checked": "2026-09-20"
 }

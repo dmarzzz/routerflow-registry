@@ -9,22 +9,16 @@
     "base_url": null,
     "docs": null
   },
-  "publishes": [
+  "public_data": [
     {
-      "what": "a public stats page, offline when checked: 'Stats are temporarily unavailable.'",
+      "what": "a public stats page (offline when last checked)",
       "url": "https://www.helicone.ai/stats",
-      "unit": "unknown",
-      "export": "none",
-      "license": null,
-      "checked": "2026-09-20"
+      "format": "none",
+      "license": null
     }
   ],
-  "volume_statements": [],
-  "routerflow": {
-    "status": "listed",
-    "volume": "not published",
-    "notes": "Re-check the stats page."
-  },
-  "last_checked": "2026-09-20",
-  "recheck_days": 14
+  "contact": null,
+  "status": "listed",
+  "added": "2026-09-20",
+  "last_checked": "2026-09-20"
 }

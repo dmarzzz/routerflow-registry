@@ -9,30 +9,16 @@
     "base_url": null,
     "docs": null
   },
-  "publishes": [
+  "public_data": [
     {
       "what": "a gated benchmark report on 2024 traffic",
       "url": "https://portkey.ai/llms-in-prod-25",
-      "unit": "report",
-      "export": "none",
-      "license": null,
-      "checked": "2026-09-20"
+      "format": "none",
+      "license": null
     }
   ],
-  "volume_statements": [
-    {
-      "quote": "Insights are based on over 2 trillion aggregated, anonymized tokens processed through Portkey AI's Gateway platform.",
-      "url": "https://portkey.ai/llms-in-prod-25",
-      "date": "2025",
-      "who": "company report page",
-      "read_by_us": true
-    }
-  ],
-  "routerflow": {
-    "status": "listed",
-    "volume": "not published",
-    "notes": "A press release of March 2026 is reported to give a daily token figure; we have not been able to read it at the source, so it is not recorded here."
-  },
-  "last_checked": "2026-09-20",
-  "recheck_days": 14
+  "contact": null,
+  "status": "listed",
+  "added": "2026-09-20",
+  "last_checked": "2026-09-20"
 }

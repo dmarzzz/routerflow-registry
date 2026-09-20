@@ -9,22 +9,16 @@
     "base_url": null,
     "docs": null
   },
-  "publishes": [
+  "public_data": [
     {
       "what": "its own measurements of providers: first-token time, availability, completion; privacy tier per route",
       "url": "https://trustedrouter.com/leaderboard",
-      "unit": "milliseconds, rates, counts of routes",
-      "export": "html and a public catalog API",
-      "license": null,
-      "checked": "2026-09-20"
+      "format": "html and a public catalog API",
+      "license": null
     }
   ],
-  "volume_statements": [],
-  "routerflow": {
-    "status": "tracked",
-    "volume": "not published",
-    "notes": "Publishes measurements, not usage."
-  },
-  "last_checked": "2026-09-20",
-  "recheck_days": 14
+  "contact": null,
+  "status": "tracked",
+  "added": "2026-09-20",
+  "last_checked": "2026-09-20"
 }
