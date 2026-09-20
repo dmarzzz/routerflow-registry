@@ -1,0 +1,30 @@
+{
+  "id": "trustedrouter",
+  "name": "TrustedRouter",
+  "operator": "TrustedRouter",
+  "homepage": "https://trustedrouter.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": null
+  },
+  "publishes": [
+    {
+      "what": "its own measurements of providers: first-token time, availability, completion; privacy tier per route",
+      "url": "https://trustedrouter.com/leaderboard",
+      "unit": "milliseconds, rates, counts of routes",
+      "export": "html and a public catalog API",
+      "license": null,
+      "checked": "2026-09-20"
+    }
+  ],
+  "volume_statements": [],
+  "routerflow": {
+    "status": "tracked",
+    "volume": "not published",
+    "notes": "Publishes measurements, not usage."
+  },
+  "last_checked": "2026-09-20",
+  "recheck_days": 14
+}

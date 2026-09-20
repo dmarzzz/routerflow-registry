@@ -1,0 +1,52 @@
+{
+  "id": "vercel-ai-gateway",
+  "name": "Vercel AI Gateway",
+  "operator": "Vercel",
+  "homepage": "https://vercel.com/ai-gateway",
+  "kind": "router",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": "https://vercel.com/docs/ai-gateway"
+  },
+  "publishes": [
+    {
+      "what": "daily share of tokens, requests, spend, images and videos by model and by lab; top-20 apps and providers as ranks",
+      "url": "https://vercel.com/ai-gateway/leaderboards/models",
+      "unit": "percent, ranks",
+      "export": "json export, /api/ai/leaderboard-export",
+      "license": "CC BY 4.0",
+      "checked": "2026-09-20"
+    }
+  ],
+  "volume_statements": [
+    {
+      "quote": "Token volume through Vercel's AI Gateway has grown from roughly two trillion to twenty trillion per month over the same period.",
+      "url": "https://finance.yahoo.com/technology/ai/articles/vercel-brings-agent-framework-full-101300041.html",
+      "date": "2026-06-17",
+      "who": "company press release, read on a syndicated copy",
+      "read_by_us": true
+    },
+    {
+      "quote": "more than 1 trillion tokens flow through the company's AI gateway daily",
+      "url": "https://techcrunch.com/2026/07/06/vercel-ceo-guillermo-rauch-on-the-fight-to-split-off-models-from-agents/",
+      "date": "2026-07-06",
+      "who": "news report, the reporter's words",
+      "read_by_us": true
+    },
+    {
+      "quote": "Every month, AI Gateway routes tens of trillions of tokens between production applications and AI labs.",
+      "url": "https://vercel.com/blog/ai-gateway-production-index-september-2026",
+      "date": "2026-09-17",
+      "who": "company blog",
+      "read_by_us": true
+    }
+  ],
+  "routerflow": {
+    "status": "tracked",
+    "volume": "estimated",
+    "notes": "No totals are published. routerflow estimates the total from the statements below and multiplies by the published shares, marked as an estimate."
+  },
+  "last_checked": "2026-09-20",
+  "recheck_days": 14
+}

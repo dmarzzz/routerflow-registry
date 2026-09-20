@@ -1,0 +1,39 @@
+{
+  "id": "your-router",
+  "name": "Your Router",
+  "operator": "Your company",
+  "homepage": "https://example.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.example.com/v1",
+    "docs": "https://example.com/docs"
+  },
+  "publishes": [
+    {
+      "what": "what the page shows, for example: tokens by model and by serving provider",
+      "url": "https://example.com/stats",
+      "unit": "tokens, percent, requests or dollars",
+      "export": "json, csv, html or none",
+      "license": "CC BY 4.0",
+      "checked": "2026-09-20"
+    }
+  ],
+  "volume_statements": [
+    {
+      "quote": "the exact words, for example: we route 3 trillion tokens a month",
+      "url": "https://example.com/blog/post",
+      "date": "2026-09-01",
+      "who": "company blog",
+      "read_by_us": false
+    }
+  ],
+  "routerflow": {
+    "status": "listed",
+    "volume": "not published",
+    "notes": ""
+  },
+  "contact": "data@example.com",
+  "last_checked": null,
+  "recheck_days": 14
+}

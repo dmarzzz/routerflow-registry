@@ -1,0 +1,21 @@
+{
+  "id": "cloudflare-ai-gateway",
+  "name": "Cloudflare AI Gateway",
+  "operator": "Cloudflare",
+  "homepage": "https://developers.cloudflare.com/ai-gateway/",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": null
+  },
+  "publishes": [],
+  "volume_statements": [],
+  "routerflow": {
+    "status": "listed",
+    "volume": "not published",
+    "notes": "Listed by name only. Nobody has checked what it publishes yet: a pull request filling this in is welcome."
+  },
+  "last_checked": null,
+  "recheck_days": 14
+}

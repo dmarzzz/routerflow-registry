@@ -1,0 +1,29 @@
+{
+  "id": "ramp-router",
+  "name": "Ramp Router",
+  "operator": "Ramp",
+  "homepage": "https://ramp.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": null
+  },
+  "publishes": [],
+  "volume_statements": [
+    {
+      "quote": "routing more than 2.75 trillion tokens monthly across production workloads",
+      "url": "https://ramp.com/blog/best-llm-gateways",
+      "date": "2026-08-28",
+      "who": "company blog, about its internal routing technology",
+      "read_by_us": true
+    }
+  ],
+  "routerflow": {
+    "status": "listed",
+    "volume": "not published",
+    "notes": "A volume statement and no breakdown."
+  },
+  "last_checked": "2026-09-20",
+  "recheck_days": 14
+}

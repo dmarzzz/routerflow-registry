@@ -1,0 +1,30 @@
+{
+  "id": "requesty",
+  "name": "Requesty",
+  "operator": "Requesty",
+  "homepage": "https://www.requesty.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": null
+  },
+  "publishes": [
+    {
+      "what": "topic notes: model and family share of spend, coding-agent model mix, finish reasons, latency",
+      "url": "https://www.requesty.ai/data",
+      "unit": "percent and rates",
+      "export": "json, csv and markdown per note; index at /data/llms.txt",
+      "license": "CC BY 4.0",
+      "checked": "2026-09-20"
+    }
+  ],
+  "volume_statements": [],
+  "routerflow": {
+    "status": "tracked",
+    "volume": "not published",
+    "notes": "Shares only, no totals and no statement of volume found."
+  },
+  "last_checked": "2026-09-20",
+  "recheck_days": 14
+}

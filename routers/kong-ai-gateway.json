@@ -1,0 +1,38 @@
+{
+  "id": "kong-ai-gateway",
+  "name": "Kong AI Gateway",
+  "operator": "Kong",
+  "homepage": "https://konghq.com/products/kong-ai-gateway",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": null
+  },
+  "publishes": [
+    {
+      "what": "model-family share of attributed request volume, in a blog post; the full report is gated",
+      "url": "https://konghq.com/blog/enterprise/enterprise-ai-governance",
+      "unit": "percent of requests",
+      "export": "none",
+      "license": null,
+      "checked": "2026-09-20"
+    }
+  ],
+  "volume_statements": [
+    {
+      "quote": "We've processed trillions of tokens, going into quadrillions.",
+      "url": "https://konghq.com/blog/enterprise/enterprise-ai-governance",
+      "date": "2026-08-06",
+      "who": "company blog",
+      "read_by_us": true
+    }
+  ],
+  "routerflow": {
+    "status": "listed",
+    "volume": "not published",
+    "notes": "The volume statement is cumulative and has no period, so it cannot anchor an estimate."
+  },
+  "last_checked": "2026-09-20",
+  "recheck_days": 14
+}
