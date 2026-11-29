@@ -1,0 +1,36 @@
+{
+  "id": "near-ai-cloud",
+  "name": "NEAR AI Cloud",
+  "operator": "NEAR AI",
+  "homepage": "https://cloud.near.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://cloud-api.near.ai/v1",
+    "docs": "https://docs.near.ai"
+  },
+  "public_data": [
+    {
+      "what": "Model catalog with pricing, modalities, features",
+      "url": "https://cloud-api.near.ai/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model list with per-token cost and verifiable (TEE) flag",
+      "url": "https://cloud-api.near.ai/v1/model/list",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "TEE attestation report for the gateway",
+      "url": "https://cloud-api.near.ai/v1/attestation/report",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

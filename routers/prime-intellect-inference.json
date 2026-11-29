@@ -1,0 +1,24 @@
+{
+  "id": "prime-intellect-inference",
+  "name": "Prime Inference / Prime Gateway",
+  "operator": "Prime Intellect",
+  "homepage": "https://www.primeintellect.ai/inference",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.pinference.ai/api/v1",
+    "docs": "https://docs.primeintellect.ai/inference/overview"
+  },
+  "public_data": [
+    {
+      "what": "Model catalog with pricing and serving type (gateway vs hosted)",
+      "url": "https://api.pinference.ai/api/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

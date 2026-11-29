@@ -1,0 +1,17 @@
+{
+  "id": "google-vertex-model-garden",
+  "name": "Vertex AI Model Garden (MaaS) + API Gateway model routing",
+  "operator": "Google Cloud",
+  "homepage": "https://cloud.google.com/model-garden",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://docs.cloud.google.com/api-gateway/docs/model-routing-overview"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

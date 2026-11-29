@@ -1,0 +1,36 @@
+{
+  "id": "venice",
+  "name": "Venice API",
+  "operator": "Venice.ai",
+  "homepage": "https://venice.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.venice.ai/api/v1",
+    "docs": "https://docs.venice.ai"
+  },
+  "public_data": [
+    {
+      "what": "Model catalog with USD and DIEM pricing, capabilities, context",
+      "url": "https://api.venice.ai/api/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model compatibility mapping (OpenAI names -> Venice models)",
+      "url": "https://api.venice.ai/api/v1/models/compatibility_mapping",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model traits (default, fastest, etc.)",
+      "url": "https://api.venice.ai/api/v1/models/traits",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

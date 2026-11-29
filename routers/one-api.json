@@ -1,0 +1,17 @@
+{
+  "id": "one-api",
+  "name": "One API",
+  "operator": "open source (songquanpeng)",
+  "homepage": "https://github.com/songquanpeng/one-api",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://{your-instance}/v1",
+    "docs": "https://github.com/songquanpeng/one-api"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

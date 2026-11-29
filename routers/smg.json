@@ -1,0 +1,17 @@
+{
+  "id": "smg",
+  "name": "SMG (engine-agnostic LLM gateway)",
+  "operator": "smg-project / LightSeek",
+  "homepage": "https://lightseek.org/smg",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/smg-project/smg"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

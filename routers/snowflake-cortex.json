@@ -1,0 +1,17 @@
+{
+  "id": "snowflake-cortex",
+  "name": "Snowflake Cortex AI (AI Functions + Cortex REST API)",
+  "operator": "Snowflake",
+  "homepage": "https://www.snowflake.com/en/product/features/cortex/",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://{account}.snowflakecomputing.com/api/v2/cortex/v1",
+    "docs": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/aisql"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

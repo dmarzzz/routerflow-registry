@@ -1,0 +1,24 @@
+{
+  "id": "routellm",
+  "name": "RouteLLM",
+  "operator": "LMSYS",
+  "homepage": "https://github.com/lm-sys/RouteLLM",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/lm-sys/RouteLLM"
+  },
+  "public_data": [
+    {
+      "what": "RouteLLM training dataset on Hugging Face (GPT-4-judged preference labels used to train routers)",
+      "url": "https://huggingface.co/api/datasets/routellm/gpt4_dataset",
+      "format": "json",
+      "license": "apache-2.0"
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

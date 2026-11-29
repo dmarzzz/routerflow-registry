@@ -1,0 +1,24 @@
+{
+  "id": "aws-bedrock-prompt-routing",
+  "name": "Amazon Bedrock intelligent prompt routing",
+  "operator": "Amazon Web Services",
+  "homepage": "https://aws.amazon.com/bedrock/",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://bedrock-runtime.{region}.amazonaws.com/openai/v1",
+    "docs": "https://docs.aws.amazon.com/bedrock/latest/userguide/prompt-routing.html"
+  },
+  "public_data": [
+    {
+      "what": "AWS Price List bulk API: Amazon Bedrock offer file index (per-region price files for every Bedrock model SKU)",
+      "url": "https://pricing.us-east-1.amazonaws.com/offers/v1.0/aws/AmazonBedrock/current/region_index.json",
+      "format": "json",
+      "license": "\"This pricing list is for informational purposes only. All prices are subject to the additional terms included in the pricing pages on http://aws.amazon.com.\" (disclaimer field in the file)"
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

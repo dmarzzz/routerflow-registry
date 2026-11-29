@@ -11,14 +11,44 @@
   },
   "public_data": [
     {
-      "what": "tokens by model, app and serving provider; quoted and effective prices, cache-hit rate, speed and uptime per endpoint",
-      "url": "https://openrouter.ai/rankings",
-      "format": "json embedded in pages and keyless stats endpoints",
+      "what": "model catalog with prices, context, supported params",
+      "url": "https://openrouter.ai/api/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "daily token and request counts per model (last 7 days), incl. reasoning, cached, tool calls, BYOK tokens",
+      "url": "https://openrouter.ai/api/frontend/v1/rankings/models",
+      "format": "json",
+      "license": "CC BY 4.0"
+    },
+    {
+      "what": "top-20 apps by tokens and requests for day/week/month",
+      "url": "https://openrouter.ai/api/frontend/v1/rankings/apps",
+      "format": "json",
+      "license": "CC BY 4.0"
+    },
+    {
+      "what": "per-endpoint (provider) stats for a model: price, quantization, latency, throughput, uptime",
+      "url": "https://openrouter.ai/api/frontend/v1/stats/endpoint?permaslug=openai/gpt-4o",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "provider list with HQ, datacenters, policy URLs",
+      "url": "https://openrouter.ai/api/v1/providers",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Data API: rankings-daily (top 50 models/day by tokens since 2025-01-01), app-rankings, benchmarks, task classifications",
+      "url": "https://openrouter.ai/api/v1/datasets/rankings-daily",
+      "format": "json",
       "license": "CC BY 4.0"
     }
   ],
   "contact": null,
   "status": "tracked",
   "added": "2026-09-20",
-  "last_checked": "2026-09-20"
+  "last_checked": "2026-11-28"
 }

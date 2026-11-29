@@ -1,24 +1,30 @@
 {
   "id": "portkey",
-  "name": "Portkey",
-  "operator": "Portkey",
+  "name": "Portkey (Prisma AIRS AI Gateway)",
+  "operator": "Palo Alto Networks (Portkey)",
   "homepage": "https://portkey.ai",
   "kind": "gateway",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
-    "docs": null
+    "openai_compatible": true,
+    "base_url": "https://api.portkey.ai/v1",
+    "docs": "https://portkey.ai/docs"
   },
   "public_data": [
     {
-      "what": "a gated benchmark report on 2024 traffic",
-      "url": "https://portkey.ai/llms-in-prod-25",
-      "format": "none",
-      "license": null
+      "what": "per-provider pricing config for all models (cents per token)",
+      "url": "https://configs.portkey.ai/pricing/openai.json",
+      "format": "json",
+      "license": "MIT (github.com/Portkey-AI/models)"
+    },
+    {
+      "what": "single-model pricing config",
+      "url": "https://api.portkey.ai/model-configs/pricing/openai/gpt-4o",
+      "format": "json",
+      "license": "MIT (github.com/Portkey-AI/models)"
     }
   ],
   "contact": null,
   "status": "listed",
   "added": "2026-09-20",
-  "last_checked": "2026-09-20"
+  "last_checked": "2026-11-28"
 }

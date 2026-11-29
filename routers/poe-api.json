@@ -1,0 +1,30 @@
+{
+  "id": "poe-api",
+  "name": "Poe API",
+  "operator": "Quora",
+  "homepage": "https://poe.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.poe.com/v1",
+    "docs": "https://creator.poe.com/docs/external-applications/openai-compatible-api"
+  },
+  "public_data": [
+    {
+      "what": "Model and bot catalog with pricing (points), features, context",
+      "url": "https://api.poe.com/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Models pricing comparison page",
+      "url": "https://poe.com/api/models",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

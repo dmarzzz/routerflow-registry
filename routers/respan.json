@@ -1,0 +1,36 @@
+{
+  "id": "respan",
+  "name": "Respan (formerly Keywords AI)",
+  "operator": "Respan",
+  "homepage": "https://www.respan.ai",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.respan.ai/api",
+    "docs": "https://www.respan.ai/docs/documentation/overview"
+  },
+  "public_data": [
+    {
+      "what": "Gateway token share by upstream provider over a range",
+      "url": "https://www.respan.ai/api/gateway-providers/usage?range=7d&metric=tokens",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "LLM leaderboard page: top models by tokens weekly, Respan Index, provider status",
+      "url": "https://www.respan.ai/ai-gateway/leaderboard",
+      "format": "html",
+      "license": null
+    },
+    {
+      "what": "Model catalog with pricing",
+      "url": "https://api.respan.ai/api/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

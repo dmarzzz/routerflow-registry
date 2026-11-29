@@ -1,0 +1,17 @@
+{
+  "id": "mozilla-any-llm",
+  "name": "any-llm (and any-llm gateway)",
+  "operator": "Mozilla.ai",
+  "homepage": "https://docs.mozilla.ai/any-llm/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://docs.mozilla.ai/any-llm/"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

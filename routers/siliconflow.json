@@ -1,0 +1,24 @@
+{
+  "id": "siliconflow",
+  "name": "SiliconFlow (硅基流动)",
+  "operator": "SiliconFlow (北京硅基流动科技)",
+  "homepage": "https://www.siliconflow.cn",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.siliconflow.cn/v1",
+    "docs": "https://docs.siliconflow.cn"
+  },
+  "public_data": [
+    {
+      "what": "OpenAI model list",
+      "url": "https://api.siliconflow.cn/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

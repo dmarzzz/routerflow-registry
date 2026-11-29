@@ -1,0 +1,17 @@
+{
+  "id": "openai-hk",
+  "name": "OpenAI-HK",
+  "operator": "OpenAI-HK",
+  "homepage": "https://openai-hk.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.openai-hk.com/v1",
+    "docs": "https://openai-hk.com/open/index"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

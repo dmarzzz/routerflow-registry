@@ -1,0 +1,17 @@
+{
+  "id": "agent-router-envoy",
+  "name": "Agent Router (formerly Envoy AI Gateway)",
+  "operator": "Agentic AI Foundation / Envoy community",
+  "homepage": "https://theagentrouter.ai/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://theagentrouter.ai/docs"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

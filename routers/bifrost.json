@@ -1,0 +1,30 @@
+{
+  "id": "bifrost",
+  "name": "Bifrost",
+  "operator": "Maxim AI",
+  "homepage": "https://www.getmaxim.ai/bifrost",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://{your_bifrost_deployment}/openai",
+    "docs": "https://docs.getbifrost.ai/"
+  },
+  "public_data": [
+    {
+      "what": "Bifrost model datasheet: pricing catalog the gateway syncs hourly (per-model token costs, context limits, deprecation dates)",
+      "url": "https://getbifrost.ai/datasheet",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Bifrost model parameters datasheet (supported params/endpoints per model)",
+      "url": "https://getbifrost.ai/datasheet/model-parameters",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

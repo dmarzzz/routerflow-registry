@@ -1,0 +1,54 @@
+{
+  "id": "zenmux",
+  "name": "ZenMux",
+  "operator": "ZenMux",
+  "homepage": "https://zenmux.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://zenmux.ai/api/v1",
+    "docs": "https://zenmux.ai/docs/guide/quickstart.html"
+  },
+  "public_data": [
+    {
+      "what": "Model leaderboard by tokens (also /requests/ and /cost/ variants), yesterday tab by default",
+      "url": "https://zenmux.ai/api/frontend/rankings/tokens/leaderboard",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Weekly token time series by model (also requests/cost)",
+      "url": "https://zenmux.ai/api/frontend/rankings/tokens/timeseries",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Weekly market share by model author (tokens)",
+      "url": "https://zenmux.ai/api/frontend/rankings/market-share/timeseries",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Homepage counters: cumulative tokens processed (millions) and insurance payouts (USD)",
+      "url": "https://zenmux.ai/api/frontend/public/statics",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model catalog with pricing (OpenAI and Anthropic shapes)",
+      "url": "https://zenmux.ai/api/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Provider list (upstream providers and base URLs)",
+      "url": "https://zenmux.ai/api/frontend/provider/list",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

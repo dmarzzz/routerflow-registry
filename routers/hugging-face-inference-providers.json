@@ -1,17 +1,24 @@
 {
   "id": "hugging-face-inference-providers",
   "name": "Hugging Face Inference Providers",
-  "operator": "Hugging",
+  "operator": "Hugging Face",
   "homepage": "https://huggingface.co/docs/inference-providers",
   "kind": "router",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
-    "docs": null
+    "openai_compatible": true,
+    "base_url": "https://router.huggingface.co/v1",
+    "docs": "https://huggingface.co/docs/inference-providers"
   },
-  "public_data": [],
+  "public_data": [
+    {
+      "what": "model catalog with per-provider status, pricing, context length, tool/structured-output support",
+      "url": "https://router.huggingface.co/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
   "contact": null,
-  "status": "listed",
+  "status": "tracked",
   "added": "2026-09-20",
-  "last_checked": null
+  "last_checked": "2026-11-28"
 }

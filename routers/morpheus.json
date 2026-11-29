@@ -1,0 +1,36 @@
+{
+  "id": "morpheus",
+  "name": "Morpheus API Gateway",
+  "operator": "Morpheus (MOR community)",
+  "homepage": "https://mor.org",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.mor.org/api/v1",
+    "docs": "https://api.mor.org/docs"
+  },
+  "public_data": [
+    {
+      "what": "Model list with on-chain blockchain IDs",
+      "url": "https://api.mor.org/api/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Gateway health incl. model counts and cache stats",
+      "url": "https://api.mor.org/health",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Morpheus Dashboard (capital/builders staking; reads public Goldsky/The Graph subgraphs)",
+      "url": "https://dashboard.mor.org",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

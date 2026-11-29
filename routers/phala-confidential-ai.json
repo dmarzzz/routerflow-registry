@@ -1,0 +1,24 @@
+{
+  "id": "phala-confidential-ai",
+  "name": "Phala Confidential AI API",
+  "operator": "Phala Network",
+  "homepage": "https://phala.com/confidential-ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.redpill.ai/v1",
+    "docs": "https://docs.phala.com/phala-cloud/confidential-ai/confidential-model/confidential-ai-api"
+  },
+  "public_data": [
+    {
+      "what": "Homepage 'Confidential model tokens/day' chart (crawled by Phala from its OpenRouter provider chart) plus attestations/users counters",
+      "url": "https://phala.com",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

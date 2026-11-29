@@ -1,0 +1,24 @@
+{
+  "id": "yunwu",
+  "name": "Yunwu API 云雾",
+  "operator": "Yunwu",
+  "homepage": "https://yunwu.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://yunwu.ai/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "new-api pricing (group ratios, endpoints)",
+      "url": "https://yunwu.ai/api/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

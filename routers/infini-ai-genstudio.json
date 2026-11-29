@@ -1,0 +1,24 @@
+{
+  "id": "infini-ai-genstudio",
+  "name": "Infini-AI GenStudio 无问芯穹",
+  "operator": "Infinigence AI 无问芯穹",
+  "homepage": "https://cloud.infini-ai.com/genstudio",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://cloud.infini-ai.com/maas/v1",
+    "docs": "https://docs.infini-ai.com"
+  },
+  "public_data": [
+    {
+      "what": "Model list",
+      "url": "https://cloud.infini-ai.com/maas/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

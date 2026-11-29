@@ -5,13 +5,20 @@
   "homepage": "https://withmartian.com",
   "kind": "router",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
-    "docs": null
+    "openai_compatible": true,
+    "base_url": "https://api.withmartian.com/v1",
+    "docs": "https://docs.withmartian.com"
   },
-  "public_data": [],
+  "public_data": [
+    {
+      "what": "gateway model catalog with pricing and reliability tier",
+      "url": "https://api.withmartian.com/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
   "contact": null,
   "status": "listed",
   "added": "2026-09-20",
-  "last_checked": null
+  "last_checked": "2026-11-28"
 }

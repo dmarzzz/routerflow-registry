@@ -1,0 +1,17 @@
+{
+  "id": "zuplo-ai-gateway",
+  "name": "Zuplo AI Gateway",
+  "operator": "Zuplo",
+  "homepage": "https://zuplo.com/ai-gateway",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://zuplo.com/docs/ai-gateway/introduction"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

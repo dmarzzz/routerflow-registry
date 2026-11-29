@@ -1,0 +1,17 @@
+{
+  "id": "nvidia-switchyard",
+  "name": "NVIDIA NeMo Switchyard",
+  "operator": "NVIDIA",
+  "homepage": "https://github.com/NVIDIA-NeMo/Switchyard",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/NVIDIA-NeMo/Switchyard"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

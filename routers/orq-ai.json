@@ -1,0 +1,24 @@
+{
+  "id": "orq-ai",
+  "name": "Orq.ai AI Gateway",
+  "operator": "Orq.ai",
+  "homepage": "https://orq.ai",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.orq.ai/v2/router",
+    "docs": "https://docs.orq.ai/ai-gateway/get-started/introduction"
+  },
+  "public_data": [
+    {
+      "what": "Model list (keyed)",
+      "url": "https://api.orq.ai/v2/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

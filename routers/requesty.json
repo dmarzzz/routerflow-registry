@@ -5,20 +5,32 @@
   "homepage": "https://www.requesty.ai",
   "kind": "router",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
-    "docs": null
+    "openai_compatible": true,
+    "base_url": "https://router.requesty.ai/v1",
+    "docs": "https://docs.requesty.ai"
   },
   "public_data": [
     {
-      "what": "topic notes: model and family share of spend, coding-agent model mix, finish reasons, latency",
-      "url": "https://www.requesty.ai/data",
-      "format": "json, csv and markdown per note; index at /data/llms.txt",
+      "what": "data notes index (monthly topic notes: share of spend, model mix, latency) with per-note data.json/csv/md",
+      "url": "https://www.requesty.ai/data/llms.txt",
+      "format": "text index -> json/csv/md",
       "license": "CC BY 4.0"
+    },
+    {
+      "what": "weekly Gateway Charts: models, labs, apps by share of tokens, movers, speed and reliability",
+      "url": "https://www.requesty.ai/data/weekly/latest.json",
+      "format": "json",
+      "license": "CC BY 4.0"
+    },
+    {
+      "what": "model catalog with prices, context, capability flags",
+      "url": "https://router.requesty.ai/v1/models",
+      "format": "json",
+      "license": null
     }
   ],
   "contact": null,
-  "status": "listed",
+  "status": "tracked",
   "added": "2026-09-20",
-  "last_checked": "2026-09-20"
+  "last_checked": "2026-11-28"
 }
