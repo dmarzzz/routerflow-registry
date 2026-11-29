@@ -1,0 +1,36 @@
+{
+  "id": "antseed",
+  "name": "Antseed",
+  "operator": "Antseed",
+  "homepage": "https://antseed.com",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://antseed.com/docs/"
+  },
+  "public_data": [
+    {
+      "what": "Third-party (AntSeedStats) network summary: settled USD, requests, tokens, buyers/sellers",
+      "url": "https://antseedstats.com/api/v1/network/summary",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Third-party (AntSeedStats) every listing with prices",
+      "url": "https://antseedstats.com/api/v1/prices",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Third-party (AntSeedStats) 24h leaders",
+      "url": "https://antseedstats.com/api/v1/leaders",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

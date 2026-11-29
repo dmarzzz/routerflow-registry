@@ -1,0 +1,30 @@
+{
+  "id": "wolfai",
+  "name": "WolfAI 全球AI聚合平台",
+  "operator": "WolfAI",
+  "homepage": "https://wolfai.top",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://wolfai.top/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Public model usage rankings (new-api /api/rankings)",
+      "url": "https://wolfai.top/api/rankings",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Public model pricing (new-api /api/pricing)",
+      "url": "https://wolfai.top/api/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

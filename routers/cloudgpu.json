@@ -1,0 +1,24 @@
+{
+  "id": "cloudgpu",
+  "name": "CloudGPU AI Gateway",
+  "operator": "CloudGPU AI Gateway",
+  "homepage": "https://cloudgpu.app",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://cloudgpu.app/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Model list",
+      "url": "https://cloudgpu.app/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

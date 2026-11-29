@@ -1,0 +1,30 @@
+{
+  "id": "aifast",
+  "name": "AI快站 (aifast.club)",
+  "operator": "AI快站 (aifast.club)",
+  "homepage": "https://www.aifast.club",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://www.aifast.club/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Pricing and group ratios",
+      "url": "https://www.aifast.club/api/pricing",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model ratio config",
+      "url": "https://www.aifast.club/api/ratio_config",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

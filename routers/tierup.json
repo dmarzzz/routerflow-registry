@@ -1,0 +1,17 @@
+{
+  "id": "tierup",
+  "name": "TierUp.AI",
+  "operator": "TierUp.AI",
+  "homepage": "https://tierup.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": null
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

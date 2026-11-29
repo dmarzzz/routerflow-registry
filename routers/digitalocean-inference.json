@@ -1,0 +1,24 @@
+{
+  "id": "digitalocean-inference",
+  "name": "DigitalOcean Inference (Gradient serverless)",
+  "operator": "DigitalOcean",
+  "homepage": "https://www.digitalocean.com/products/gradient/platform",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://inference.do-ai.run/v1",
+    "docs": "https://docs.digitalocean.com/products/gradient-ai-platform/details/models/"
+  },
+  "public_data": [
+    {
+      "what": "Supported models doc (HTML)",
+      "url": "https://docs.digitalocean.com/products/gradient-ai-platform/details/models/",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

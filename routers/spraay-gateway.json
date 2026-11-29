@@ -1,0 +1,36 @@
+{
+  "id": "spraay-gateway",
+  "name": "Spraay x402 Gateway",
+  "operator": "Spraay (plagtech)",
+  "homepage": "https://gateway.spraay.app",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://gateway.spraay.app/api/v1",
+    "docs": "https://github.com/plagtech/spraay-x402-gateway"
+  },
+  "public_data": [
+    {
+      "what": "Gateway stats: paid requests and revenue per endpoint",
+      "url": "https://gateway.spraay.app/stats",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Free model catalogue mirror with providers (OpenRouter, BlockRun)",
+      "url": "https://gateway.spraay.app/free/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "x402 discovery document",
+      "url": "https://gateway.spraay.app/.well-known/x402.json",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "ambient",
+  "name": "Ambient",
+  "operator": "Ambient",
+  "homepage": "https://ambient.xyz",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.ambient.xyz/v1",
+    "docs": "https://ambient.xyz/docs"
+  },
+  "public_data": [
+    {
+      "what": "Model list",
+      "url": "https://api.ambient.xyz/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

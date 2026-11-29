@@ -1,0 +1,24 @@
+{
+  "id": "coderplan",
+  "name": "CoderPlan",
+  "operator": "CoderPlan",
+  "homepage": "https://coderplan.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://coderplan.ai/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Public model pricing (new-api /api/pricing)",
+      "url": "https://coderplan.ai/api/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

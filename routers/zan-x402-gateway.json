@@ -1,0 +1,24 @@
+{
+  "id": "zan-x402-gateway",
+  "name": "ZAN x402 Gateway",
+  "operator": "ZAN (Ant Digital Technologies)",
+  "homepage": "https://docs.zan.top/docs/ai-models",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://x402.zan.top/v1",
+    "docs": "https://docs.zan.top/docs/ai-models"
+  },
+  "public_data": [
+    {
+      "what": "Keyless AI model discovery with per-token prices",
+      "url": "https://x402.zan.top/v1/discovery/ai",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

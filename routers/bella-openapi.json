@@ -1,0 +1,17 @@
+{
+  "id": "bella-openapi",
+  "name": "Bella OpenAPI",
+  "operator": "Lianjia (Beike)",
+  "homepage": "https://github.com/LianjiaTech/bella-openapi",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/LianjiaTech/bella-openapi"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

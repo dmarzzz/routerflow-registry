@@ -1,0 +1,24 @@
+{
+  "id": "mira-network",
+  "name": "Mira Network API",
+  "operator": "Mira Network",
+  "homepage": "https://mira.network",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.mira.network/v1",
+    "docs": "https://docs.mira.network"
+  },
+  "public_data": [
+    {
+      "what": "Model list",
+      "url": "https://api.mira.network/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}
