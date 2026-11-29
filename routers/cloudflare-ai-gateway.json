@@ -5,13 +5,13 @@
   "homepage": "https://developers.cloudflare.com/ai-gateway/",
   "kind": "gateway",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
-    "docs": null
+    "openai_compatible": true,
+    "base_url": "https://gateway.ai.cloudflare.com/v1/{account_id}/{gateway_id}/compat",
+    "docs": "https://developers.cloudflare.com/ai-gateway/usage/chat-completion/"
   },
   "public_data": [],
   "contact": null,
   "status": "listed",
   "added": "2026-09-20",
-  "last_checked": null
+  "last_checked": "2026-11-28"
 }

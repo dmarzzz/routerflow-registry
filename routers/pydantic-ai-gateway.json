@@ -1,0 +1,17 @@
+{
+  "id": "pydantic-ai-gateway",
+  "name": "Pydantic AI Gateway",
+  "operator": "Pydantic",
+  "homepage": "https://gateway.pydantic.dev",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://gateway-us.pydantic.dev/proxy",
+    "docs": "https://pydantic.dev/docs/ai/overview/gateway/"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

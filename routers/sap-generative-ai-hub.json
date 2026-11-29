@@ -1,0 +1,17 @@
+{
+  "id": "sap-generative-ai-hub",
+  "name": "SAP generative AI hub (SAP AI Core)",
+  "operator": "SAP",
+  "homepage": "https://www.sap.com/products/artificial-intelligence/generative-ai-hub.html",
+  "kind": "router",
+  "api": {
+    "openai_compatible": false,
+    "base_url": null,
+    "docs": "https://help.sap.com/docs/sap-ai-core"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

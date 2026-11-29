@@ -5,20 +5,26 @@
   "homepage": "https://trustedrouter.com",
   "kind": "router",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
-    "docs": null
+    "openai_compatible": true,
+    "base_url": "https://api.trustedrouter.com/v1",
+    "docs": "https://trustedrouter.com/docs"
   },
   "public_data": [
     {
-      "what": "its own measurements of providers: first-token time, availability, completion; privacy tier per route",
+      "what": "model catalog with per-route prices, providers and privacy tier",
+      "url": "https://api.trustedrouter.com/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "provider and model leaderboard: first-token latency, completion rate, effective throughput from real requests",
       "url": "https://trustedrouter.com/leaderboard",
-      "format": "html and a public catalog API",
+      "format": "html",
       "license": null
     }
   ],
   "contact": null,
   "status": "tracked",
   "added": "2026-09-20",
-  "last_checked": "2026-09-20"
+  "last_checked": "2026-11-28"
 }

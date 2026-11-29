@@ -1,0 +1,24 @@
+{
+  "id": "langdb",
+  "name": "LangDB AI Gateway",
+  "operator": "LangDB",
+  "homepage": "https://langdb.ai/",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.us-east-1.langdb.ai/{project_id}/v1",
+    "docs": "https://docs.langdb.ai/"
+  },
+  "public_data": [
+    {
+      "what": "LangDB model directory with embedded per-model pricing JSON",
+      "url": "https://langdb.ai/app/models",
+      "format": "html (embedded json)",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "databricks-unity-ai-gateway",
+  "name": "Databricks Unity AI Gateway (formerly Mosaic AI Gateway)",
+  "operator": "Databricks",
+  "homepage": "https://www.databricks.com/product/artificial-intelligence/ai-gateway",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://{workspace}.cloud.databricks.com/serving-endpoints",
+    "docs": "https://docs.databricks.com/aws/en/ai-gateway/"
+  },
+  "public_data": [
+    {
+      "what": "system.ai_gateway.usage system table (per-request token usage inside a customer workspace)",
+      "url": "https://docs.databricks.com/gcp/en/ai-gateway/usage-tracking",
+      "format": "sql table",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

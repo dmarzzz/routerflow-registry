@@ -1,0 +1,17 @@
+{
+  "id": "clirelay",
+  "name": "CliRelay",
+  "operator": "kittors",
+  "homepage": "https://github.com/kittors/CliRelay",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/kittors/CliRelay"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

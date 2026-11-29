@@ -1,0 +1,17 @@
+{
+  "id": "krakend-ai-gateway",
+  "name": "KrakenD AI Gateway",
+  "operator": "KrakenD",
+  "homepage": "https://www.krakend.io/docs/ai-gateway/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://www.krakend.io/docs/ai-gateway/"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

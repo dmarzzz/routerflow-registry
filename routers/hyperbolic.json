@@ -1,0 +1,24 @@
+{
+  "id": "hyperbolic",
+  "name": "Hyperbolic (Flux inference)",
+  "operator": "Hyperbolic Labs",
+  "homepage": "https://hyperbolic.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.hyperbolic.ai/inference/v1",
+    "docs": "https://hyperbolic.ai/docs/inference/overview"
+  },
+  "public_data": [
+    {
+      "what": "Model list (keyed)",
+      "url": "https://api.hyperbolic.ai/inference/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

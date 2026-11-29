@@ -1,0 +1,17 @@
+{
+  "id": "higress",
+  "name": "Higress",
+  "operator": "Alibaba (CNCF Sandbox)",
+  "homepage": "https://higress.ai/en/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://higress.ai/en/docs/"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

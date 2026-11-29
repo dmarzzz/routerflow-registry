@@ -1,0 +1,17 @@
+{
+  "id": "apache-apisix-ai-gateway",
+  "name": "Apache APISIX AI gateway",
+  "operator": "Apache Software Foundation",
+  "homepage": "https://apisix.apache.org/ai-gateway/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://apisix.apache.org/ai-gateway/"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

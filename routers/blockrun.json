@@ -1,0 +1,30 @@
+{
+  "id": "blockrun",
+  "name": "BlockRun gateway (ClawRouter)",
+  "operator": "BlockRun",
+  "homepage": "https://blockrun.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://blockrun.ai/api/v1",
+    "docs": "https://blockrun.ai/docs"
+  },
+  "public_data": [
+    {
+      "what": "Model catalog with pricing, billing mode, platform fee",
+      "url": "https://blockrun.ai/api/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model catalog (api host)",
+      "url": "https://api.blockrun.ai/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

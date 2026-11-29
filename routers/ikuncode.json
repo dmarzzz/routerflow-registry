@@ -1,0 +1,24 @@
+{
+  "id": "ikuncode",
+  "name": "IKunCode",
+  "operator": "IKunCode",
+  "homepage": "https://api.ikuncode.cc",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.ikuncode.cc/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Public model pricing (new-api /api/pricing)",
+      "url": "https://api.ikuncode.cc/api/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

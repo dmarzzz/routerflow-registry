@@ -1,0 +1,30 @@
+{
+  "id": "gen-api",
+  "name": "GenAPI",
+  "operator": "GenAPI",
+  "homepage": "https://gen-api.ru",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://proxy.gen-api.ru/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Network catalog with costs (keyless)",
+      "url": "https://api.gen-api.ru/api/v1/networks",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "OpenAI-compatible model list (keyless)",
+      "url": "https://proxy.gen-api.ru/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

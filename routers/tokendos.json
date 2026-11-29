@@ -1,0 +1,24 @@
+{
+  "id": "tokendos",
+  "name": "TokenDos",
+  "operator": "TokenDos",
+  "homepage": "https://www.tokendos.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.tokendos.com/v1",
+    "docs": "https://www.tokendos.com/tokendos-docs"
+  },
+  "public_data": [
+    {
+      "what": "Operator public terms/scale JSON",
+      "url": "https://www.tokendos.com/api/tokendos/public/terms",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

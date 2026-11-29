@@ -1,0 +1,17 @@
+{
+  "id": "aihelms",
+  "name": "AIHelms",
+  "operator": "beizhu-1209",
+  "homepage": "https://github.com/beizhu-1209/AIHelms",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/beizhu-1209/AIHelms"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

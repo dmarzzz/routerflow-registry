@@ -1,0 +1,24 @@
+{
+  "id": "sydney-ai",
+  "name": "兔子API",
+  "operator": "unknown",
+  "homepage": "https://api.sydney-ai.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.sydney-ai.com/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "new-api pricing table (model_ratio, completion_ratio, group ratios)",
+      "url": "https://api.sydney-ai.com/api/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "orbio",
+  "name": "Orbio",
+  "operator": "Orbio",
+  "homepage": "https://www.orbio.so",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://www.orbio.so/api/v1",
+    "docs": "https://www.orbio.so/developers"
+  },
+  "public_data": [
+    {
+      "what": "Network analytics: daily requests, tokens, per-model split, CREDIT order book, totals",
+      "url": "https://www.orbio.so/api/analytics",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Public model catalogue with pricing",
+      "url": "https://www.orbio.so/api/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

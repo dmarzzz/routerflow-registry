@@ -1,0 +1,24 @@
+{
+  "id": "lanyun-maas",
+  "name": "蓝耘 MaaS (Lanyun)",
+  "operator": "蓝耘科技",
+  "homepage": "https://lanyun.net",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://maas-api.lanyun.net/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Model list with token prices (keyless)",
+      "url": "https://maas-api.lanyun.net/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

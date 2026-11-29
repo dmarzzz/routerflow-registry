@@ -1,0 +1,17 @@
+{
+  "id": "agicto",
+  "name": "AGICTO 大模型调用枢纽",
+  "operator": "AGICTO",
+  "homepage": "https://agicto.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.agicto.cn/v1",
+    "docs": null
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "pinata-inference",
+  "name": "Pinata Inference",
+  "operator": "Pinata",
+  "homepage": "https://pinata.cloud",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://agents.pinata.cloud/v0/llm",
+    "docs": "https://docs.pinata.cloud/inference/chat-completions"
+  },
+  "public_data": [
+    {
+      "what": "Model list with per-token prices",
+      "url": "https://agents.pinata.cloud/v0/llm/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

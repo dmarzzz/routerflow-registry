@@ -1,0 +1,30 @@
+{
+  "id": "gptoai",
+  "name": "专业中转API (gptoai.top)",
+  "operator": "gptoai.top",
+  "homepage": "https://api.gptoai.top",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.gptoai.top/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Public model usage rankings (new-api /api/rankings)",
+      "url": "https://api.gptoai.top/api/rankings",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Public model pricing (new-api /api/pricing)",
+      "url": "https://api.gptoai.top/api/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "gptunnel",
+  "name": "GPTunneL",
+  "operator": "GPTunneL",
+  "homepage": "https://gptunnel.ru",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://gptunnel.ru/v1",
+    "docs": "https://docs.gptunnel.ru"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

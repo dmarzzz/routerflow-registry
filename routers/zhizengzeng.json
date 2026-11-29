@@ -1,0 +1,24 @@
+{
+  "id": "zhizengzeng",
+  "name": "智增增 (ZhiZengZeng)",
+  "operator": "智增增",
+  "homepage": "https://api.zhizengzeng.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.zhizengzeng.com/v1",
+    "docs": "https://doc.zhizengzeng.com"
+  },
+  "public_data": [
+    {
+      "what": "Model list (/v1/models, keyless)",
+      "url": "https://api.zhizengzeng.com/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

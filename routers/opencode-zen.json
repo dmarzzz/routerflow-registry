@@ -1,0 +1,30 @@
+{
+  "id": "opencode-zen",
+  "name": "OpenCode Zen",
+  "operator": "OpenCode (Anomaly)",
+  "homepage": "https://opencode.ai/zen",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://opencode.ai/zen/v1",
+    "docs": "https://opencode.ai/docs/zen"
+  },
+  "public_data": [
+    {
+      "what": "OpenCode usage rankings: daily tokens per model, top models, session cost, token cost, cache ratio, market share, geo breakdown",
+      "url": "https://opencode.ai/data",
+      "format": "html",
+      "license": null
+    },
+    {
+      "what": "Zen model catalog with costs, limits, capabilities",
+      "url": "https://opencode.ai/zen/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "tracked",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

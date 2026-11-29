@@ -1,0 +1,17 @@
+{
+  "id": "apiclaw",
+  "name": "APIClaw",
+  "operator": "APIClaw",
+  "homepage": "https://apiclaw.biz",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://apiclaw.biz/v1",
+    "docs": null
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

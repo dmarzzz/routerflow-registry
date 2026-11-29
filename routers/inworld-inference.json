@@ -1,0 +1,24 @@
+{
+  "id": "inworld-inference",
+  "name": "Inworld Inference (formerly Inworld Router)",
+  "operator": "Inworld AI",
+  "homepage": "https://inworld.ai/inference",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.inworld.ai/v1",
+    "docs": "https://docs.inworld.ai/introduction"
+  },
+  "public_data": [
+    {
+      "what": "Model list (keyed)",
+      "url": "https://api.inworld.ai/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

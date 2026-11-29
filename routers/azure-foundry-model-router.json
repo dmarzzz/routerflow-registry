@@ -1,0 +1,24 @@
+{
+  "id": "azure-foundry-model-router",
+  "name": "Microsoft Foundry model router",
+  "operator": "Microsoft",
+  "homepage": "https://ai.azure.com/",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://{resource}.openai.azure.com/openai/v1",
+    "docs": "https://learn.microsoft.com/en-us/azure/ai-foundry/openai/concepts/model-router"
+  },
+  "public_data": [
+    {
+      "what": "Azure Retail Prices API filtered to serviceName 'Foundry Models' (per-model per-region token meters)",
+      "url": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20%27Foundry%20Models%27",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

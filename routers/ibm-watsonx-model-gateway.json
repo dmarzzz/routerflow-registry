@@ -1,0 +1,17 @@
+{
+  "id": "ibm-watsonx-model-gateway",
+  "name": "IBM watsonx.ai Model Gateway",
+  "operator": "IBM",
+  "homepage": "https://www.ibm.com/new/announcements/watsonx-ai-model-gateway-in-public-preview",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://ibm.github.io/watsonx-ai-python-sdk/v1.9.1/model_gateway.html"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

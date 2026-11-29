@@ -1,0 +1,30 @@
+{
+  "id": "aiwave",
+  "name": "AIWave",
+  "operator": "AIWave",
+  "homepage": "https://aiwave.live",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://aiwave.live/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Model token rankings, 7d, with daily per-model and per-vendor history (new-api /api/rankings)",
+      "url": "https://aiwave.live/api/rankings",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Pricing (new-api)",
+      "url": "https://aiwave.live/api/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

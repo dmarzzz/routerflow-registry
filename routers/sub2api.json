@@ -1,0 +1,17 @@
+{
+  "id": "sub2api",
+  "name": "Sub2API",
+  "operator": "Wei-Shaw",
+  "homepage": "https://github.com/Wei-Shaw/sub2api",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/Wei-Shaw/sub2api"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

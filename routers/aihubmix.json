@@ -1,0 +1,54 @@
+{
+  "id": "aihubmix",
+  "name": "AIHubMix",
+  "operator": "AIHubMix, LLC",
+  "homepage": "https://aihubmix.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://aihubmix.com/v1",
+    "docs": "https://docs.aihubmix.com"
+  },
+  "public_data": [
+    {
+      "what": "Per-model usage totals (call_count, token_used), 30-day window",
+      "url": "https://aihubmix.com/call/mdl_usage_cnt",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Per-model daily usage (date, model, call_count, token_used)",
+      "url": "https://aihubmix.com/call/mdl_usage_dtl",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "App ranking by tokens (app_name, app_url, token_count)",
+      "url": "https://aihubmix.com/call/appc/rank",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model catalog with pricing, context, modalities, endpoints",
+      "url": "https://aihubmix.com/api/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "OpenAI-style model list",
+      "url": "https://aihubmix.com/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model square / model info with ratios",
+      "url": "https://aihubmix.com/call/models_square",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

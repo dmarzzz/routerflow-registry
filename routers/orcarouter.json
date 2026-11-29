@@ -1,0 +1,48 @@
+{
+  "id": "orcarouter",
+  "name": "OrcaRouter",
+  "operator": "OrcaRouter",
+  "homepage": "https://www.orcarouter.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.orcarouter.ai/v1",
+    "docs": "https://docs.orcarouter.ai/introduction"
+  },
+  "public_data": [
+    {
+      "what": "Reliability board: per-model success rate, p50/p99 latency, TPS, price",
+      "url": "https://api.orcarouter.ai/api/public/reliability-board",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Documented public leaderboard API (battle, categories, trends, volume share, composite, buzz, RSS)",
+      "url": "https://docs.orcarouter.ai/api/public-leaderboard",
+      "format": "html",
+      "license": null
+    },
+    {
+      "what": "Model id list",
+      "url": "https://api.orcarouter.ai/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "new-api pricing table (model_ratio, completion_ratio, group ratios)",
+      "url": "https://www.orcarouter.ai/api/pricing",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "new-api site status/config",
+      "url": "https://www.orcarouter.ai/api/status",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

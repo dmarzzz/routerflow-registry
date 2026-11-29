@@ -1,0 +1,24 @@
+{
+  "id": "burn-hair",
+  "name": "头顶冒火 (burn.hair)",
+  "operator": "unknown",
+  "homepage": "https://burn.hair",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://burn.hair/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Price list (CNY/USD rate, discount, per-model input/output)",
+      "url": "https://burn.hair/api/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

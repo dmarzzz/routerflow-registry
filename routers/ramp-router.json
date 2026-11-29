@@ -1,17 +1,24 @@
 {
   "id": "ramp-router",
-  "name": "Ramp Router",
+  "name": "Router (Ramp)",
   "operator": "Ramp",
-  "homepage": "https://ramp.com",
+  "homepage": "https://router.com",
   "kind": "router",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
-    "docs": null
+    "openai_compatible": true,
+    "base_url": "https://api.router.com/v1",
+    "docs": "https://docs.router.com/"
   },
-  "public_data": [],
+  "public_data": [
+    {
+      "what": "Model directory with list prices, context, release dates",
+      "url": "https://router.com/models",
+      "format": "html",
+      "license": null
+    }
+  ],
   "contact": null,
   "status": "listed",
   "added": "2026-09-20",
-  "last_checked": "2026-09-20"
+  "last_checked": "2026-11-28"
 }

@@ -1,0 +1,17 @@
+{
+  "id": "crynux",
+  "name": "Crynux",
+  "operator": "Crynux",
+  "homepage": "https://crynux.io",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.crynux-as.xyz/api/{endpoint_token}/v1",
+    "docs": "https://docs.crynux.io/application-development/how-to-run-llm-using-crynux-network"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

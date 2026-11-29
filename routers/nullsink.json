@@ -1,0 +1,24 @@
+{
+  "id": "nullsink",
+  "name": "nullsink",
+  "operator": "nullsink",
+  "homepage": "https://nullsink.is",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://nullsink.is/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Model list with USD/Mtok pricing",
+      "url": "https://nullsink.is/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

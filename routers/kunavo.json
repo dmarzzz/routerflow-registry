@@ -1,0 +1,17 @@
+{
+  "id": "kunavo",
+  "name": "Kunavo",
+  "operator": "Kunavo",
+  "homepage": "https://kunavo.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://kunavo.com/v1",
+    "docs": null
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

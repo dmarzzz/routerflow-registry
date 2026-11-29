@@ -1,0 +1,24 @@
+{
+  "id": "siliconflow-tokenplus",
+  "name": "TokenPlus 词元优选",
+  "operator": "SiliconFlow",
+  "homepage": "https://www.tokenplus.cn",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.tokenplus.cn/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Model square with per-model prices (server-rendered table)",
+      "url": "https://www.tokenplus.cn/models",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

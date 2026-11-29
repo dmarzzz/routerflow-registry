@@ -1,0 +1,17 @@
+{
+  "id": "xuanshu-api",
+  "name": "玄枢API (XuanShu API)",
+  "operator": "玄枢API",
+  "homepage": "https://www.xuanshuapi.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://www.xuanshuapi.com/v1",
+    "docs": null
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

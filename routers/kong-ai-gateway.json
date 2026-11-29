@@ -5,20 +5,13 @@
   "homepage": "https://konghq.com/products/kong-ai-gateway",
   "kind": "gateway",
   "api": {
-    "openai_compatible": null,
+    "openai_compatible": true,
     "base_url": null,
-    "docs": null
+    "docs": "https://developer.konghq.com/ai-gateway/"
   },
-  "public_data": [
-    {
-      "what": "model-family share of attributed request volume, in a blog post; the full report is gated",
-      "url": "https://konghq.com/blog/enterprise/enterprise-ai-governance",
-      "format": "none",
-      "license": null
-    }
-  ],
+  "public_data": [],
   "contact": null,
   "status": "listed",
   "added": "2026-09-20",
-  "last_checked": "2026-09-20"
+  "last_checked": "2026-11-28"
 }

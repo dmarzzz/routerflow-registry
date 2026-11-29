@@ -1,0 +1,30 @@
+{
+  "id": "routstr",
+  "name": "Routstr",
+  "operator": "Routstr (open source)",
+  "homepage": "https://routstr.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://docs.routstr.com"
+  },
+  "public_data": [
+    {
+      "what": "Network stats page (30d requests, tokens, revenue in sats, providers) from node-published analytics",
+      "url": "https://routstr.com/stats",
+      "format": "html",
+      "license": null
+    },
+    {
+      "what": "Provider (node) directory",
+      "url": "https://routstr.com/providers",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "one-hub",
+  "name": "One Hub",
+  "operator": "MartialBE",
+  "homepage": "https://github.com/MartialBE/one-hub",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/MartialBE/one-hub"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}
