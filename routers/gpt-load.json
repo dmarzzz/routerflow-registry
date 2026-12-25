@@ -1,0 +1,17 @@
+{
+  "id": "gpt-load",
+  "name": "GPT-Load",
+  "operator": "open source (tbphp)",
+  "homepage": "https://gpt-load.com/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/tbphp/gpt-load"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

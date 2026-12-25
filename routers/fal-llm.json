@@ -1,0 +1,24 @@
+{
+  "id": "fal-llm",
+  "name": "fal (OpenRouter router endpoint)",
+  "operator": "fal",
+  "homepage": "https://fal.ai/models/openrouter/router",
+  "kind": "router",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": "https://fal.ai/models/openrouter/router"
+  },
+  "public_data": [
+    {
+      "what": "fal model gallery catalog (mostly media, includes proxy-hosted models)",
+      "url": "https://fal.ai/api/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

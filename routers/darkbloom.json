@@ -1,0 +1,30 @@
+{
+  "id": "darkbloom",
+  "name": "Darkbloom",
+  "operator": "Eigen Labs",
+  "homepage": "https://www.darkbloom.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.darkbloom.dev/v1",
+    "docs": "https://docs.darkbloom.dev/introduction"
+  },
+  "public_data": [
+    {
+      "what": "Provider attestation registry: every Apple Silicon provider with chip, memory, models served, status, attestation state",
+      "url": "https://api.darkbloom.dev/v1/providers/attestation",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model list (keyed)",
+      "url": "https://api.darkbloom.dev/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "tracked",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

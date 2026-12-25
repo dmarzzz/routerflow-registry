@@ -1,0 +1,17 @@
+{
+  "id": "done-hub",
+  "name": "Done Hub",
+  "operator": "deanxv",
+  "homepage": "https://github.com/deanxv/done-hub",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/deanxv/done-hub"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

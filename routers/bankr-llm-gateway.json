@@ -1,0 +1,24 @@
+{
+  "id": "bankr-llm-gateway",
+  "name": "Bankr LLM Gateway",
+  "operator": "Bankr",
+  "homepage": "https://bankr.bot",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://llm.bankr.bot/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Model list (keyed)",
+      "url": "https://llm.bankr.bot/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

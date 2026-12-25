@@ -1,0 +1,17 @@
+{
+  "id": "opencodex",
+  "name": "opencodex",
+  "operator": "lidge-jun",
+  "homepage": "https://github.com/lidge-jun/opencodex",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/lidge-jun/opencodex"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

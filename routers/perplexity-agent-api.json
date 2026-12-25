@@ -1,0 +1,24 @@
+{
+  "id": "perplexity-agent-api",
+  "name": "Perplexity Agent API",
+  "operator": "Perplexity AI",
+  "homepage": "https://www.perplexity.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.perplexity.ai/v1",
+    "docs": "https://docs.perplexity.ai/docs/agent-api/quickstart"
+  },
+  "public_data": [
+    {
+      "what": "Agent API model list with per-token prices (HTML)",
+      "url": "https://docs.perplexity.ai/docs/agent-api/models",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

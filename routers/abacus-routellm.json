@@ -1,0 +1,24 @@
+{
+  "id": "abacus-routellm",
+  "name": "RouteLLM API",
+  "operator": "Abacus.AI",
+  "homepage": "https://abacus.ai/help/developer-platform/route-llm",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://routellm.abacus.ai/v1",
+    "docs": "https://abacus.ai/help/developer-platform/route-llm"
+  },
+  "public_data": [
+    {
+      "what": "Model list with input/output token rates, including route-llm router models",
+      "url": "https://routellm.abacus.ai/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

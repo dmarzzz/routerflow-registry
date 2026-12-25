@@ -1,0 +1,60 @@
+{
+  "id": "llm-gateway",
+  "name": "LLM Gateway",
+  "operator": "LLM Gateway (theopenco)",
+  "homepage": "https://llmgateway.io",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.llmgateway.io/v1",
+    "docs": "https://docs.llmgateway.io"
+  },
+  "public_data": [
+    {
+      "what": "Per-model token and request totals for a window, plus provider totals and a time series",
+      "url": "https://internal.llmgateway.io/public/models/stats?window=7d",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Per-provider performance: logs, errors, cache hits, avg TTFT, throughput, uptime, tokens",
+      "url": "https://internal.llmgateway.io/public/providers/stats?window=7d",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Per-provider last-24h request count, errors, uptime and official status-page state",
+      "url": "https://internal.llmgateway.io/public/providers/status",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Year-to-date usage report by month (tokens, requests, top model, active models/providers)",
+      "url": "https://internal.llmgateway.io/public/models/report",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Usage by client app (source), tokens and requests",
+      "url": "https://internal.llmgateway.io/public/apps",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Annual model survey results (value/quality/speed scores)",
+      "url": "https://internal.llmgateway.io/public/model-survey/results",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model catalog with per-provider pricing and capabilities",
+      "url": "https://api.llmgateway.io/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

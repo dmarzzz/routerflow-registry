@@ -1,0 +1,17 @@
+{
+  "id": "new-api",
+  "name": "New API",
+  "operator": "QuantumNous",
+  "homepage": "https://www.newapi.ai/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://{your-instance}/v1",
+    "docs": "https://docs.newapi.pro/"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

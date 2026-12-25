@@ -1,0 +1,24 @@
+{
+  "id": "llmapi-ai",
+  "name": "LLM API",
+  "operator": "LLM API",
+  "homepage": "https://llmapi.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.llmapi.ai/v1",
+    "docs": "https://docs.llmapi.ai"
+  },
+  "public_data": [
+    {
+      "what": "Model catalog with price summaries and per-provider offers",
+      "url": "https://api.llmapi.ai/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

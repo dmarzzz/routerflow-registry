@@ -1,0 +1,24 @@
+{
+  "id": "heroku-managed-inference",
+  "name": "Heroku Managed Inference and Agents",
+  "operator": "Heroku (Salesforce)",
+  "homepage": "https://www.heroku.com/ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://us.inference.heroku.com/v1",
+    "docs": "https://devcenter.heroku.com/articles/heroku-inference"
+  },
+  "public_data": [
+    {
+      "what": "Available models with type, regions and state",
+      "url": "https://us.inference.heroku.com/available-models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kilo-gateway",
+  "name": "Kilo Gateway",
+  "operator": "Kilo Code",
+  "homepage": "https://kilo.ai/gateway",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.kilo.ai/api/gateway",
+    "docs": "https://kilo.ai/docs/gateway"
+  },
+  "public_data": [
+    {
+      "what": "Model records with 7-day token usage and daily weekly token series from Kilo Code traffic, plus prices, speed, benchmarks",
+      "url": "https://kilo.ai/api/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Live leaderboard of models by real Kilo Code usage (server-rendered, embedded weeklyTokenUsage per model)",
+      "url": "https://kilo.ai/leaderboard",
+      "format": "html",
+      "license": null
+    },
+    {
+      "what": "AI Provider Token Race: weekly token usage by lab, Jun 2025 to Nov 2026, open-weight share",
+      "url": "https://kilo.ai/leaderboard/race",
+      "format": "html",
+      "license": null
+    },
+    {
+      "what": "Gateway model catalog (OpenRouter-shaped) with pricing and inference provider ids",
+      "url": "https://api.kilo.ai/api/gateway/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "tracked",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

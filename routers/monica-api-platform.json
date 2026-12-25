@@ -1,0 +1,24 @@
+{
+  "id": "monica-api-platform",
+  "name": "Monica API Platform",
+  "operator": "Monica (Butterfly Effect)",
+  "homepage": "https://platform.monica.im",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://openapi.monica.im/v1",
+    "docs": "https://platform.monica.im/docs/en/overview"
+  },
+  "public_data": [
+    {
+      "what": "Models and pricing page (HTML)",
+      "url": "https://platform.monica.im/docs/en/models-and-pricing",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

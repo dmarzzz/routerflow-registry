@@ -1,0 +1,24 @@
+{
+  "id": "302-ai",
+  "name": "302.AI",
+  "operator": "302.AI",
+  "homepage": "https://302.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.302.ai/v1",
+    "docs": "https://doc.302.ai"
+  },
+  "public_data": [
+    {
+      "what": "OpenAI model list",
+      "url": "https://api.302.ai/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

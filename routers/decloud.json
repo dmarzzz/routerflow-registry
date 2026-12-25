@@ -1,0 +1,17 @@
+{
+  "id": "decloud",
+  "name": "deCloud",
+  "operator": "deCloud",
+  "homepage": "https://macdecloud.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://macdecloud.com/v1",
+    "docs": null
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

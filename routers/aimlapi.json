@@ -1,0 +1,24 @@
+{
+  "id": "aimlapi",
+  "name": "AI/ML API",
+  "operator": "AI/ML API",
+  "homepage": "https://aimlapi.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.aimlapi.com/v1",
+    "docs": "https://docs.aimlapi.com"
+  },
+  "public_data": [
+    {
+      "what": "Full model catalog (all modalities) with metadata",
+      "url": "https://api.aimlapi.com/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

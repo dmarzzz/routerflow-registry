@@ -1,0 +1,17 @@
+{
+  "id": "traefik-ai-gateway",
+  "name": "Traefik AI Gateway (Traefik Hub)",
+  "operator": "Traefik Labs",
+  "homepage": "https://traefik.io/solutions/ai-gateway",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://doc.traefik.io/traefik-hub/ai-gateway/overview"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "chatanywhere",
+  "name": "ChatAnywhere (GPT_API_free)",
+  "operator": "ChatAnywhere",
+  "homepage": "https://chatanywhere.tech",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.chatanywhere.tech/v1",
+    "docs": "https://github.com/chatanywhere/GPT_API_free"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "mulesoft-ai-gateway",
+  "name": "MuleSoft AI Gateway (Flex Gateway Model Proxy)",
+  "operator": "MuleSoft (Salesforce)",
+  "homepage": "https://www.mulesoft.com/platform/ai-gateway",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://docs.mulesoft.com/gateway/latest/flex-gateway-llm-proxy"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "aiping",
+  "name": "AI Ping",
+  "operator": "Qingcheng Jizhi 清程极智",
+  "homepage": "https://aiping.cn",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://aiping.cn/api/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "OpenAI model list with price ranges across providers",
+      "url": "https://aiping.cn/api/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Provider benchmark data (TTFT, throughput, availability per supplier)",
+      "url": "https://aiping.cn/api/v1/maashub/supplier/list/v2",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

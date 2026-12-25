@@ -1,0 +1,17 @@
+{
+  "id": "axway-amplify-ai-gateway",
+  "name": "Axway Amplify AI Gateway",
+  "operator": "Axway",
+  "homepage": "https://www.axway.com/en/products/amplify-ai-gateway",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": false,
+    "base_url": null,
+    "docs": "https://www.axway.com/en/products/amplify-ai-gateway"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

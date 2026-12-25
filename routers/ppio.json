@@ -1,0 +1,24 @@
+{
+  "id": "ppio",
+  "name": "PPIO 派欧云",
+  "operator": "PPIO (派想未来/派欧云)",
+  "homepage": "https://ppio.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.ppinfra.com/v3/openai",
+    "docs": "https://ppio.com/docs"
+  },
+  "public_data": [
+    {
+      "what": "Model list with prices",
+      "url": "https://api.ppinfra.com/v3/openai/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

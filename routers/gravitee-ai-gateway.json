@@ -1,0 +1,17 @@
+{
+  "id": "gravitee-ai-gateway",
+  "name": "Gravitee AI Gateway",
+  "operator": "Gravitee.io",
+  "homepage": "https://www.gravitee.io/platform/ai-gateway",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": null
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "weave-router",
+  "name": "Weave Router",
+  "operator": "Weave (workweave.ai)",
+  "homepage": "https://weaveos.com/products/router",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://router.workweave.ai",
+    "docs": "https://docs.weaveos.com/router/overview"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

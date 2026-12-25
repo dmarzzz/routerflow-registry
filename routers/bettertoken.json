@@ -1,0 +1,24 @@
+{
+  "id": "bettertoken",
+  "name": "BetterToken",
+  "operator": "BetterToken",
+  "homepage": "https://bettertoken.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://bettertoken.ai/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Public model pricing (new-api /api/pricing)",
+      "url": "https://bettertoken.ai/api/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "nvidia-llm-router-blueprint",
+  "name": "NVIDIA AI Blueprint: LLM Router",
+  "operator": "NVIDIA",
+  "homepage": "https://build.nvidia.com/nvidia/llm-router",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/NVIDIA-AI-Blueprints/llm-router"
+  },
+  "public_data": [
+    {
+      "what": "NVIDIA API catalog model list (models the blueprint can route to via build.nvidia.com)",
+      "url": "https://integrate.api.nvidia.com/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

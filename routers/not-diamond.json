@@ -5,13 +5,20 @@
   "homepage": "https://www.notdiamond.ai",
   "kind": "router",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
-    "docs": null
+    "openai_compatible": false,
+    "base_url": "https://api.notdiamond.ai",
+    "docs": "https://docs.notdiamond.ai/reference/"
   },
-  "public_data": [],
+  "public_data": [
+    {
+      "what": "list of models the router can select, with provider, context length and prices",
+      "url": "https://api.notdiamond.ai/v2/models",
+      "format": "json",
+      "license": null
+    }
+  ],
   "contact": null,
   "status": "listed",
   "added": "2026-09-20",
-  "last_checked": null
+  "last_checked": "2026-11-28"
 }

@@ -1,0 +1,17 @@
+{
+  "id": "coai",
+  "name": "CoAI (formerly ChatNio)",
+  "operator": "coaidev",
+  "homepage": "https://coai.dev/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/coaidev/coai"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -5,20 +5,26 @@
   "homepage": "https://vercel.com/ai-gateway",
   "kind": "router",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
+    "openai_compatible": true,
+    "base_url": "https://ai-gateway.vercel.sh/v1",
     "docs": "https://vercel.com/docs/ai-gateway"
   },
   "public_data": [
     {
-      "what": "daily share of tokens, requests, spend, images and videos by model and by lab; top-20 apps and providers as ranks",
-      "url": "https://vercel.com/ai-gateway/leaderboards/models",
-      "format": "json export, /api/ai/leaderboard-export",
+      "what": "daily share of tokens, requests, spend, images and videos by model, lab, app and provider",
+      "url": "https://vercel.com/api/ai/leaderboard-export",
+      "format": "json",
       "license": "CC BY 4.0"
+    },
+    {
+      "what": "model catalog with pricing, context window, ZDR/no-training flags",
+      "url": "https://ai-gateway.vercel.sh/v1/models",
+      "format": "json",
+      "license": null
     }
   ],
   "contact": null,
   "status": "tracked",
   "added": "2026-09-20",
-  "last_checked": "2026-09-20"
+  "last_checked": "2026-11-28"
 }

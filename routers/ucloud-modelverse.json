@@ -1,0 +1,24 @@
+{
+  "id": "ucloud-modelverse",
+  "name": "UCloud UModelverse 优云智算",
+  "operator": "UCloud (优云智算 Compshare)",
+  "homepage": "https://www.compshare.cn",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.modelverse.cn/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Model list (keyless)",
+      "url": "https://api.modelverse.cn/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

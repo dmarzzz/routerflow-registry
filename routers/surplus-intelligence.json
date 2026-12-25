@@ -1,0 +1,30 @@
+{
+  "id": "surplus-intelligence",
+  "name": "Surplus Intelligence",
+  "operator": "Surplus Intelligence",
+  "homepage": "https://www.surplusintelligence.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.surplusintelligence.ai/v1",
+    "docs": "https://www.surplusintelligence.ai/docs"
+  },
+  "public_data": [
+    {
+      "what": "Daily usage analytics: requests, input/output/cache tokens, savings, model split (28-day window)",
+      "url": "https://api.surplusintelligence.ai/api/analytics/usage",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model catalogue with per-token pricing",
+      "url": "https://api.surplusintelligence.ai/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

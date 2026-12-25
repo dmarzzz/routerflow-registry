@@ -1,0 +1,24 @@
+{
+  "id": "ppq",
+  "name": "PayPerQ (PPQ.AI)",
+  "operator": "PayPerQ",
+  "homepage": "https://ppq.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.ppq.ai/v1",
+    "docs": "https://ppq.ai/api-docs"
+  },
+  "public_data": [
+    {
+      "what": "Model catalog with privacy level, popularity flag",
+      "url": "https://api.ppq.ai/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

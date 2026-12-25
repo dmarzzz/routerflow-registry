@@ -1,0 +1,24 @@
+{
+  "id": "tinfoil",
+  "name": "Tinfoil",
+  "operator": "Tinfoil",
+  "homepage": "https://tinfoil.sh",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://inference.tinfoil.sh/v1",
+    "docs": "https://docs.tinfoil.sh"
+  },
+  "public_data": [
+    {
+      "what": "Model catalog with pricing",
+      "url": "https://api.tinfoil.sh/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

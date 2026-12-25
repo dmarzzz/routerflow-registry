@@ -1,0 +1,17 @@
+{
+  "id": "netlify-ai-gateway",
+  "name": "Netlify AI Gateway",
+  "operator": "Netlify",
+  "homepage": "https://www.netlify.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://docs.netlify.com/build/ai-gateway/overview/"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

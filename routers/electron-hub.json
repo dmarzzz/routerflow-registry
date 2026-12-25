@@ -1,0 +1,42 @@
+{
+  "id": "electron-hub",
+  "name": "Electron Hub",
+  "operator": "Electron Hub",
+  "homepage": "https://www.electronhub.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.electronhub.ai/v1",
+    "docs": "https://docs.electronhub.ai"
+  },
+  "public_data": [
+    {
+      "what": "Global live and cumulative traffic: rpm/rpd, input/output tokens per minute/hour/day, totals daily/weekly/monthly/all-time",
+      "url": "https://api.electronhub.ai/v1/stats/global",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Per-model daily usage series (calls, input, output tokens)",
+      "url": "https://benchmark.electronhub.ai/rankings?window=7d&limit=80",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Benchmark scheduler status (models probed every 3h)",
+      "url": "https://benchmark.electronhub.ai/status",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model catalog with pricing and providers",
+      "url": "https://api.electronhub.ai/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

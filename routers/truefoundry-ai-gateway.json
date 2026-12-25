@@ -1,0 +1,17 @@
+{
+  "id": "truefoundry-ai-gateway",
+  "name": "TrueFoundry AI Gateway",
+  "operator": "TrueFoundry",
+  "homepage": "https://www.truefoundry.com/ai-gateway",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://docs.truefoundry.com/gateway/intro"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

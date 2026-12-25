@@ -1,0 +1,24 @@
+{
+  "id": "modelscope-api-inference",
+  "name": "ModelScope API-Inference",
+  "operator": "Alibaba ModelScope 魔搭社区",
+  "homepage": "https://modelscope.cn",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api-inference.modelscope.cn/v1",
+    "docs": "https://modelscope.cn/docs/model-service/API-Inference/intro"
+  },
+  "public_data": [
+    {
+      "what": "OpenAI model list",
+      "url": "https://api-inference.modelscope.cn/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "llmio",
+  "name": "LLMIO",
+  "operator": "atopos31",
+  "homepage": "https://github.com/atopos31/llmio",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/atopos31/llmio"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

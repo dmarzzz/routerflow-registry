@@ -1,0 +1,54 @@
+{
+  "id": "chutes",
+  "name": "Chutes",
+  "operator": "Chutes / Rayon Labs (Bittensor SN64)",
+  "homepage": "https://chutes.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://llm.chutes.ai/v1",
+    "docs": "https://chutes.ai/docs"
+  },
+  "public_data": [
+    {
+      "what": "Per-model daily LLM usage: requests, input/output/cached tokens, avg TPS, avg TTFT, since 2025-01-30",
+      "url": "https://api.chutes.ai/invocations/stats/llm",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Per-chute daily USD spend and invocation counts (recent ~10 days)",
+      "url": "https://api.chutes.ai/invocations/usage",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Chute (deployment) catalog with images, templates, readme",
+      "url": "https://api.chutes.ai/chutes/?limit=5",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "LLM model catalog with USD and TAO prices",
+      "url": "https://llm.chutes.ai/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Miner stats: instances, compute seconds/units, invocation counts per miner hotkey",
+      "url": "https://api.chutes.ai/miner/stats",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Idle/provisioned GPU counts by GPU type",
+      "url": "https://api.chutes.ai/nodes/",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "tracked",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

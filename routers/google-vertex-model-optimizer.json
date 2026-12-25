@@ -1,0 +1,24 @@
+{
+  "id": "google-vertex-model-optimizer",
+  "name": "Vertex AI Model Optimizer (Gemini Enterprise Agent Platform)",
+  "operator": "Google Cloud",
+  "homepage": "https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/vertex-ai-model-optimizer",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://{location}-aiplatform.googleapis.com/v1/projects/{project}/locations/{location}/endpoints/openapi",
+    "docs": "https://cloud.google.com/vertex-ai/generative-ai/docs/model-reference/vertex-ai-model-optimizer"
+  },
+  "public_data": [
+    {
+      "what": "Vertex AI / Agent Platform generative AI pricing page (per-model token prices incl. partner models)",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

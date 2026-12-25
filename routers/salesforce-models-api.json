@@ -1,0 +1,17 @@
+{
+  "id": "salesforce-models-api",
+  "name": "Salesforce Models API (Einstein Trust Layer)",
+  "operator": "Salesforce",
+  "homepage": "https://developer.salesforce.com/docs/ai/agentforce/guide/models-api.html",
+  "kind": "router",
+  "api": {
+    "openai_compatible": false,
+    "base_url": "https://api.salesforce.com/einstein/platform/v1",
+    "docs": "https://developer.salesforce.com/docs/ai/agentforce/guide/models-api.html"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

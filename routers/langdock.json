@@ -1,0 +1,24 @@
+{
+  "id": "langdock",
+  "name": "Langdock API",
+  "operator": "Langdock",
+  "homepage": "https://langdock.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.langdock.com/openai/{region}/v1",
+    "docs": "https://docs.langdock.com/en/developer/completion-api/openai"
+  },
+  "public_data": [
+    {
+      "what": "Model list (keyed)",
+      "url": "https://api.langdock.com/openai/eu/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

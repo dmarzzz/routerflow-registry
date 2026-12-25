@@ -1,0 +1,17 @@
+{
+  "id": "manifest-llm-gateway",
+  "name": "Manifest LLM Gateway",
+  "operator": "Manifest",
+  "homepage": "https://manifest.build/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/mnfst/llm-gateway"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

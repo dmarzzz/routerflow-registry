@@ -1,0 +1,17 @@
+{
+  "id": "omniroute",
+  "name": "OmniRoute",
+  "operator": "Cheaper Inference",
+  "homepage": "https://omniroute.online/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/cheaper-inference/OmniRoute"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cometapi",
+  "name": "CometAPI",
+  "operator": "CometAPI",
+  "homepage": "https://www.cometapi.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.cometapi.com/v1",
+    "docs": "https://apidoc.cometapi.com"
+  },
+  "public_data": [
+    {
+      "what": "Model catalog with pricing and official pricing, router flag, estimated response time",
+      "url": "https://www.cometapi.com/api/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Popular models list",
+      "url": "https://www.cometapi.com/api/models/popular?limit=10",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Per-model hourly perf series: TTFT, latency, success rate, TPS",
+      "url": "https://www.cometapi.com/api/perf-metrics?model=gpt-6.1-sol",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Per-model heartbeat probes (~6 min) with ping",
+      "url": "https://www.cometapi.com/api/model-stability?model=gpt-6.1-sol",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "f5-ai-gateway",
+  "name": "F5 AI Gateway",
+  "operator": "F5",
+  "homepage": "https://www.f5.com/products/ai-gateway",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": "https://www.f5.com/products/ai-gateway"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

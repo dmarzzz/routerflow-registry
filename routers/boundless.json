@@ -1,0 +1,36 @@
+{
+  "id": "boundless",
+  "name": "Boundless Inference",
+  "operator": "Boundless Networks, Inc.",
+  "homepage": "https://boundless.network",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.inference.boundless.network/v1",
+    "docs": "https://inference.boundless.network/docs"
+  },
+  "public_data": [
+    {
+      "what": "top models by share of token volume through the gateway, all teams, last 30 days (append .md for a markdown table)",
+      "url": "https://inference.boundless.network/rankings",
+      "format": "html",
+      "license": null
+    },
+    {
+      "what": "top labs by share of token volume, last 30 days (append .md for a markdown table)",
+      "url": "https://inference.boundless.network/rankings/labs",
+      "format": "html",
+      "license": null
+    },
+    {
+      "what": "model catalog and live rate card: per-model input, output and cached prices, context, data retention, serving flag",
+      "url": "https://inference.boundless.network/api/catalog",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": "support@boundless.network",
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

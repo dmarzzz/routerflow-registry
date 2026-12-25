@@ -1,0 +1,17 @@
+{
+  "id": "claude-relay-service",
+  "name": "Claude Relay Service (CRS)",
+  "operator": "Wei-Shaw",
+  "homepage": "https://github.com/Wei-Shaw/claude-relay-service",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/Wei-Shaw/claude-relay-service"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

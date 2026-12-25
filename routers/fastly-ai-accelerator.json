@@ -1,0 +1,17 @@
+{
+  "id": "fastly-ai-accelerator",
+  "name": "Fastly AI Accelerator",
+  "operator": "Fastly",
+  "homepage": "https://www.fastly.com/products/ai",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://www.fastly.com/products/ai"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

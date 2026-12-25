@@ -1,0 +1,24 @@
+{
+  "id": "surp",
+  "name": "surp",
+  "operator": "ivcained (independent)",
+  "homepage": "https://surp.ivc.lol",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://surp.ivc.lol/v1",
+    "docs": "https://surp.ivc.lol/docs"
+  },
+  "public_data": [
+    {
+      "what": "Routing combos with live cheapest Surplus price, pool size and seller count",
+      "url": "https://surp.ivc.lol/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

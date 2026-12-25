@@ -1,0 +1,30 @@
+{
+  "id": "eden-ai",
+  "name": "Eden AI",
+  "operator": "Eden AI",
+  "homepage": "https://www.edenai.co",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.edenai.run/v3/llm",
+    "docs": "https://www.edenai.co/docs"
+  },
+  "public_data": [
+    {
+      "what": "LLM catalog with per-provider pricing, list pricing, discounts, regions, ZDR flags",
+      "url": "https://api.edenai.run/v3/llm/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Non-LLM subfeature catalog with prices (OCR, image, speech, ...)",
+      "url": "https://api.edenai.run/v2/info/provider_subfeatures",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

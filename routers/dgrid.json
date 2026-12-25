@@ -1,0 +1,17 @@
+{
+  "id": "dgrid",
+  "name": "DGrid AI Gateway",
+  "operator": "DGrid AI",
+  "homepage": "https://dgrid.ai",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.dgrid.ai/v1",
+    "docs": "https://docs.dgrid.ai/ai-gateway/overview"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "highflame",
+  "name": "Highflame (formerly Javelin)",
+  "operator": "Highflame",
+  "homepage": "https://highflame.com/",
+  "kind": "gateway",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": null
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -3,15 +3,28 @@
   "name": "Glama Gateway",
   "operator": "Glama",
   "homepage": "https://glama.ai/gateway",
-  "kind": "gateway",
+  "kind": "router",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
+    "openai_compatible": true,
+    "base_url": "https://glama.ai/api/gateway/openai/v1",
     "docs": null
   },
-  "public_data": [],
+  "public_data": [
+    {
+      "what": "model catalog with per-token prices, max input/output tokens and capabilities",
+      "url": "https://glama.ai/api/gateway/openai/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Gateway model list with per-token prices and capabilities",
+      "url": "https://glama.ai/api/gateway/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
   "contact": null,
   "status": "listed",
   "added": "2026-09-20",
-  "last_checked": null
+  "last_checked": "2026-11-28"
 }

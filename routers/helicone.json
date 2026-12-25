@@ -1,24 +1,36 @@
 {
   "id": "helicone",
-  "name": "Helicone AI Gateway",
-  "operator": "Helicone",
+  "name": "Helicone",
+  "operator": "Helicone (acquired by Mintlify)",
   "homepage": "https://www.helicone.ai",
   "kind": "gateway",
   "api": {
-    "openai_compatible": null,
-    "base_url": null,
-    "docs": null
+    "openai_compatible": true,
+    "base_url": "https://ai-gateway.helicone.ai/v1",
+    "docs": "https://docs.helicone.ai"
   },
   "public_data": [
     {
-      "what": "a public stats page (offline when last checked)",
+      "what": "open-source LLM cost table: per-1M input/output cost by provider and model match rule",
+      "url": "https://www.helicone.ai/api/llm-costs",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "gateway model list",
+      "url": "https://ai-gateway.helicone.ai/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "AI Gateway stats / model leaderboard page",
       "url": "https://www.helicone.ai/stats",
-      "format": "none",
+      "format": "html",
       "license": null
     }
   ],
   "contact": null,
   "status": "listed",
   "added": "2026-09-20",
-  "last_checked": "2026-09-20"
+  "last_checked": "2026-11-28"
 }

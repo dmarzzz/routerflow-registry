@@ -1,0 +1,17 @@
+{
+  "id": "octopus",
+  "name": "Octopus",
+  "operator": "bestruirui",
+  "homepage": "https://github.com/bestruirui/octopus",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://github.com/bestruirui/octopus"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

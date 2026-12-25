@@ -1,0 +1,17 @@
+{
+  "id": "mlflow-ai-gateway",
+  "name": "MLflow AI Gateway",
+  "operator": "MLflow (Linux Foundation) / Databricks",
+  "homepage": "https://mlflow.org/docs/latest/genai/governance/ai-gateway/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": true,
+    "base_url": null,
+    "docs": "https://mlflow.org/docs/latest/genai/governance/ai-gateway/"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

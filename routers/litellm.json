@@ -1,17 +1,24 @@
 {
   "id": "litellm",
   "name": "LiteLLM",
-  "operator": "LiteLLM",
+  "operator": "BerriAI",
   "homepage": "https://www.litellm.ai",
   "kind": "self-hosted",
   "api": {
-    "openai_compatible": null,
+    "openai_compatible": true,
     "base_url": null,
-    "docs": null
+    "docs": "https://docs.litellm.ai/docs/"
   },
-  "public_data": [],
+  "public_data": [
+    {
+      "what": "model price and context-window table used for cost tracking",
+      "url": "https://raw.githubusercontent.com/BerriAI/litellm/main/model_prices_and_context_window.json",
+      "format": "json",
+      "license": "repo license (GitHub reports NOASSERTION: core MIT, enterprise dir separate)"
+    }
+  ],
   "contact": null,
   "status": "listed",
   "added": "2026-09-20",
-  "last_checked": null
+  "last_checked": "2026-11-28"
 }

@@ -1,0 +1,24 @@
+{
+  "id": "volcengine-ark",
+  "name": "Volcengine Ark 火山方舟",
+  "operator": "ByteDance / Volcengine",
+  "homepage": "https://www.volcengine.com/product/ark",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "docs": "https://www.volcengine.com/docs/82379"
+  },
+  "public_data": [
+    {
+      "what": "Model list",
+      "url": "https://ark.cn-beijing.volces.com/api/v3/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

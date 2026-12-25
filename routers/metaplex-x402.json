@@ -1,0 +1,30 @@
+{
+  "id": "metaplex-x402",
+  "name": "Metaplex x402 inference",
+  "operator": "Metaplex Foundation",
+  "homepage": "https://www.metaplex.com/docs/agents/x402",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.metaplex.com/x402",
+    "docs": "https://www.metaplex.com/docs/agents/x402"
+  },
+  "public_data": [
+    {
+      "what": "Free model ID list",
+      "url": "https://api.metaplex.com/x402/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Free rate card (token prices, minimums)",
+      "url": "https://api.metaplex.com/x402/pricing",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

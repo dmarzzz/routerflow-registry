@@ -1,0 +1,30 @@
+{
+  "id": "puter-ai",
+  "name": "Puter.js AI",
+  "operator": "Puter Technologies",
+  "homepage": "https://developer.puter.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": false,
+    "base_url": "https://api.puter.com/puterai",
+    "docs": "https://docs.puter.com/AI/"
+  },
+  "public_data": [
+    {
+      "what": "Model id list across upstream providers",
+      "url": "https://api.puter.com/puterai/chat/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Model details with pricing and speed variants",
+      "url": "https://api.puter.com/puterai/chat/models/details",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

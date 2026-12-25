@@ -1,0 +1,17 @@
+{
+  "id": "gptsapi",
+  "name": "GPTs API (gptsapi.net)",
+  "operator": "unknown (often linked to WildCard)",
+  "homepage": "https://gptsapi.net",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.gptsapi.net/v1",
+    "docs": null
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "inference-net",
+  "name": "Inference.net",
+  "operator": "Inference.net (formerly Kuzco)",
+  "homepage": "https://inference.net",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.inference.net/v1",
+    "docs": "https://docs.inference.net"
+  },
+  "public_data": [
+    {
+      "what": "Model catalog with pricing",
+      "url": "https://api.inference.net/v1/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Models and pricing page",
+      "url": "https://inference.net/models",
+      "format": "html",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

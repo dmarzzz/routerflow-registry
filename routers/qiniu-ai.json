@@ -1,0 +1,24 @@
+{
+  "id": "qiniu-ai",
+  "name": "Qiniu AI 大模型广场 (MaaS)",
+  "operator": "Qiniu (七牛智能, 02567.HK)",
+  "homepage": "https://www.qiniu.com/ai/models",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.qnaigc.com/v1",
+    "docs": "https://developer.qiniu.com/aitokenapi"
+  },
+  "public_data": [
+    {
+      "what": "Model list with context, max_tokens, service_status",
+      "url": "https://api.qnaigc.com/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

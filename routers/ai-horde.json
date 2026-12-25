@@ -1,0 +1,42 @@
+{
+  "id": "ai-horde",
+  "name": "AI Horde",
+  "operator": "Haidra (volunteer, open source)",
+  "homepage": "https://aihorde.net",
+  "kind": "router",
+  "api": {
+    "openai_compatible": false,
+    "base_url": "https://aihorde.net/api/v2",
+    "docs": "https://aihorde.net/api/"
+  },
+  "public_data": [
+    {
+      "what": "Text generation totals: requests and tokens per minute/hour/day/month/all-time",
+      "url": "https://aihorde.net/api/v2/stats/text/totals",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Per-model text request counts for day/month/total",
+      "url": "https://aihorde.net/api/v2/stats/text/models?period=month",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Live text models: workers, queue, performance, ETA",
+      "url": "https://aihorde.net/api/v2/status/models?type=text",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Live cluster performance: queued requests, worker counts, past-minute tokens",
+      "url": "https://aihorde.net/api/v2/status/performance",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "tracked",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

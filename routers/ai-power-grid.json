@@ -1,0 +1,24 @@
+{
+  "id": "ai-power-grid",
+  "name": "AI Power Grid",
+  "operator": "AI Power Grid",
+  "homepage": "https://aipowergrid.io",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://api.aipowergrid.io/v1",
+    "docs": null
+  },
+  "public_data": [
+    {
+      "what": "Model list with pricing",
+      "url": "https://api.aipowergrid.io/v1/models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

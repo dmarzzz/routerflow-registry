@@ -1,0 +1,30 @@
+{
+  "id": "dmxapi",
+  "name": "DMXAPI",
+  "operator": "DMXAPI",
+  "homepage": "https://www.dmxapi.cn",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://www.dmxapi.cn/v1",
+    "docs": "https://doc.dmxapi.cn"
+  },
+  "public_data": [
+    {
+      "what": "new-api built-in model/vendor token rankings (7-day window, daily history, top movers)",
+      "url": "https://www.dmxapi.cn/api/rankings",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "new-api site status (announcements, nav modules)",
+      "url": "https://www.dmxapi.cn/api/status",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

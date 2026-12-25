@@ -1,0 +1,17 @@
+{
+  "id": "wso2-ai-gateway",
+  "name": "WSO2 AI Gateway (API Manager / Bijira)",
+  "operator": "WSO2",
+  "homepage": "https://wso2.com/api-manager/usecases/ai-gateway/",
+  "kind": "self-hosted",
+  "api": {
+    "openai_compatible": null,
+    "base_url": null,
+    "docs": "https://apim.docs.wso2.com/en/4.7.0/ai-gateway/ai-gateway-overview/"
+  },
+  "public_data": [],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}

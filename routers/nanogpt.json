@@ -1,0 +1,36 @@
+{
+  "id": "nanogpt",
+  "name": "NanoGPT",
+  "operator": "NanoGPT",
+  "homepage": "https://nano-gpt.com",
+  "kind": "router",
+  "api": {
+    "openai_compatible": true,
+    "base_url": "https://nano-gpt.com/api/v1",
+    "docs": "https://docs.nano-gpt.com"
+  },
+  "public_data": [
+    {
+      "what": "Model list; ?detailed=true adds pricing and context limits",
+      "url": "https://nano-gpt.com/api/v1/models?detailed=true",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Full catalog across text/image/video/audio with pricing",
+      "url": "https://nano-gpt.com/api/models",
+      "format": "json",
+      "license": null
+    },
+    {
+      "what": "Rerank model list with prices",
+      "url": "https://nano-gpt.com/api/v1/rerank-models",
+      "format": "json",
+      "license": null
+    }
+  ],
+  "contact": null,
+  "status": "listed",
+  "added": "2026-11-28",
+  "last_checked": "2026-11-28"
+}
