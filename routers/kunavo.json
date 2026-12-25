@@ -6,12 +6,12 @@
   "kind": "router",
   "api": {
     "openai_compatible": true,
-    "base_url": "https://kunavo.com/v1",
-    "docs": null
+    "base_url": "https://api.kunavo.com/v1",
+    "docs": "https://kunavo.com/docs/authentication"
   },
   "public_data": [],
   "contact": null,
   "status": "listed",
   "added": "2026-11-28",
-  "last_checked": "2026-11-28"
+  "last_checked": "2026-12-24"
 }
